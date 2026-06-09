@@ -1,0 +1,119 @@
+Email Spam Classifier Using Machine Learning
+
+📌 Project Overview
+
+The Email Spam Classifier is a Machine Learning-based application that automatically classifies emails as Spam or Not Spam (Ham). The system analyzes email content and predicts its category using the Naive Bayes algorithm.
+
+❗ Problem Statement
+
+With the increasing use of email communication, users receive a large number of unwanted and fraudulent emails. These spam emails may contain advertisements, phishing links, or malicious content, making manual filtering difficult and time-consuming. Therefore, an intelligent system is required to automatically identify and classify spam emails to improve security and user experience.
+
+🎯 Objectives
+
+- Detect spam emails automatically.
+- Improve email security.
+- Reduce unwanted messages.
+- Apply machine learning techniques for text classification.
+
+🛠 Technologies Used
+
+Front End
+
+- Streamlit
+- HTML
+- CSS
+
+Back End
+
+- Python
+- Scikit-learn
+- Pandas
+- NLTK
+
+Database
+
+- SQLite
+
+Machine Learning Algorithm
+
+- Naive Bayes
+
+📂 Project Structure
+
+Email-Spam-Classifier/
+│
+├── dataset/
+│   └── spam.csv
+├── model/
+│   ├── spam_model.pkl
+│   └── vectorizer.pkl
+├── app.py
+├── train_model.py
+├── requirements.txt
+├── README.md
+└── database.db
+
+⚙️ Working Procedure
+
+1. Load the email dataset.
+2. Preprocess the email text.
+3. Convert text into numerical features using TF-IDF.
+4. Train the Naive Bayes classifier.
+5. Predict whether an email is Spam or Not Spam.
+6. Store the prediction result in the database.
+
+📊 System Architecture
+
+User
+  ↓
+Front End
+  ↓
+Python Backend
+  ↓
+TF-IDF Vectorizer
+  ↓
+Naive Bayes Algorithm
+  ↓
+Prediction
+  ↓
+Database
+
+📋 Features
+
+- Spam email detection
+- User-friendly interface
+- Fast prediction
+- Database storage
+- Machine learning-based classification
+
+🗃 Database Schema
+
+EMAIL Table
+
+Column Name| Data Type
+Email_ID| Integer
+Email_Text| Text
+Result| Text
+Date| Date
+
+🧪 Example
+
+Input
+
+Congratulations! You have won ₹50,000.
+Click here to claim your prize.
+
+Output
+
+Prediction: SPAM
+
+🚀 Future Enhancements
+
+- Real-time email filtering
+- Phishing email detection
+- Deep learning integration
+- Web application deployment
+
+👨‍💻 Author
+
+First-Year Artificial Intelligence and Data Science Student
